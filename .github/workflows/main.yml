@@ -3,7 +3,7 @@ name: Run Jasmine Tests
 on:
   push:
     branches:
-      - master
+      - main
 
 jobs:
   jasmine_tests:
